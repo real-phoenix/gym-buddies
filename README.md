@@ -24,7 +24,7 @@ Gym Buddies is a full-stack gym management application built with Java Spring Bo
 
 ### Data and Seed
 
-* 1 Admin user (`Shreya Admin`).
+* 1 Admin user (`gym`).
 * 1 explicit active member (`Mayoos`) for demonstration.
 * 50 synthetic users (`FitUser001` to `FitUser050`).
 * Pre-populated activities: each user has 3–6 activities + 200 additional random activities to simulate a busy gym.
