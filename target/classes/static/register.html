@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Register - Gym Buddies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header"><h1>Gym Buddies</h1></div>
+
+  <div class="section">
+    <h2>Register</h2>
+    <input id="regName" placeholder="Full name" />
+    <input id="regEmail" placeholder="Email" />
+    <input id="regPassword" placeholder="Password" type="password" />
+    <label>Membership plan (optional at sign-up)</label>
+    <select id="regPlan" class="small">
+      <option value="">No membership</option>
+      <option value="1">1 Month</option>
+      <option value="3">3 Months</option>
+      <option value="6">6 Months</option>
+      <option value="12">12 Months</option>
+    </select>
+    <input id="regStart" type="date" />
+    <button onclick="registerUser()">Register</button>
+    <p>Already have account? <a href="login.html">Login</a></p>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
